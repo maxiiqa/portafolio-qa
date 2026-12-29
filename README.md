@@ -9,15 +9,28 @@ Estoy formándome como QA y uso este repositorio para mostrar lo que voy aprendi
 | Carpeta | Qué hay |
 |---|---|
 | [sql](sql) | Consultas sobre la base Northwind, con el resultado esperado de cada una |
+| [postman](postman) | Colección con 6 pedidos a la API pública JSONPlaceholder y su entorno |
+
+### Pruebas de API
+
+| Pedido | Método | Código esperado |
+|---|---|---|
+| Obtener usuario existente | GET | 200 |
+| Obtener usuario inexistente | GET | 404 |
+| Crear post | POST | 201 |
+| Reemplazar post | PUT | 200 |
+| Modificar título del post | PATCH | 200 |
+| Borrar post | DELETE | 200 |
 
 ### Próximamente
 
-- Colección de Postman con pruebas sobre una API pública
+- Validaciones automáticas en Postman
 - Casos de prueba y reportes de bugs
 
 ## Herramientas
 
 - SQL Server Express y SQL Server Management Studio (SSMS)
+- Postman
 
 ## Cómo ejecutar las consultas
 
