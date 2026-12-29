@@ -1,0 +1,12 @@
+$kind: http-request
+description: ""
+url: "{{baseUrl}}/posts/1"
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \  \"title\": \"Título modificado\"\r
+
+    }"
+order: 5000

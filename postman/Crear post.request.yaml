@@ -1,0 +1,16 @@
+$kind: http-request
+description: ""
+url: "{{baseUrl}}/posts"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"title\": \"Mi primer post\",\r
+
+    \  \"body\": \"Probando\",\r
+
+    \  \"userId\": 1\r
+
+    }"
+order: 2000
