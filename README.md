@@ -1,4 +1,4 @@
-# QA Portfolio
+# Portafolio de QA
 
 Práctica personal de testing: consultas SQL para validar datos, pruebas de API y casos de prueba.
 
