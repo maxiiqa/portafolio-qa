@@ -11,6 +11,10 @@ Estoy formándome como QA y uso este repositorio para mostrar lo que voy aprendi
 | [sql](sql) | Consultas sobre la base Northwind, con el resultado esperado de cada una |
 | [postman](postman) | Colección con 6 pedidos a la API pública JSONPlaceholder y su entorno |
 
+### Base de datos
+
+Las consultas SQL usan **Northwind**, una base de ejemplo de Microsoft para practicar. Simula una empresa ficticia que vende alimentos, con sus clientes, pedidos, productos y proveedores. No contiene datos reales.
+
 ### Pruebas de API
 
 | Pedido | Método | Código esperado |
